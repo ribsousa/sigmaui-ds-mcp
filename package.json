@@ -1,0 +1,34 @@
+{
+  "name": "@bernoulli/sigmaui-ds-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP Server para consulta de componentes do SigmaUI DS durante codificação de telas",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "stdio": "bun src/stdio.ts",
+    "inspect": "bunx @modelcontextprotocol/inspector bun src/stdio.ts",
+    "catalog:generate": "bun --preload ./scripts/lib/preload.ts scripts/generate-catalog.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.79",
+    "@ai-sdk/google": "^3.0.79",
+    "@ai-sdk/openai": "^3.0.65",
+    "@hono/mcp": "^0.3.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "ai": "^6.0.191",
+    "hono": "^4.7.11",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@vue/compiler-sfc": "^3.5.34",
+    "prettier": "^3.8.3"
+  },
+  "overrides": {
+    "zod": "^4.0.0"
+  }
+}

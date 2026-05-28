@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/feedback/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/layout/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/navigation/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/surfaces/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/button/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/constants/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/input/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/select/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/sigma-switch/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/sigma-select/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/data-display/avatar/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/data-display/badge/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/data-display/chip/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/data-display/table/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/feedback/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/surfaces/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/navigation/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/layout/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/data-display/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/inputs/checkbox/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/inputs/radio-group/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/_ui/inputs/switch/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/dropzone/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/multiselect/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/data-display/bar-chart/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/data-display/pie-chart/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/input-date-picker/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/calendar/**)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/src/components/inputs/range-date-picker/**)",
+      "Bash(find /home/ronaldo/apps/pd-sigmaui-ds -type f -name \"*.ts\" -o -name \"*.vue\" -o -name \"*.json\" | head -50)",
+      "Read(//home/ronaldo/apps/pd-sigmaui-ds/**)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)"
+    ]
+  }
+}
