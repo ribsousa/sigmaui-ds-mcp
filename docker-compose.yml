@@ -1,5 +1,7 @@
+name: sigmaui-ds
+
 services:
-  mcp-server:
+  mcp:
     build: .
     ports:
       - "${PORT:-3333}:3333"
