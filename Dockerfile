@@ -9,7 +9,7 @@ RUN bun install --frozen-lockfile --production
 # Imagem final
 FROM base
 COPY --from=deps /app/node_modules ./node_modules
-COPY package.json ./
+COPY package.json tsconfig.json ./
 COPY src ./src
 
 ENV PORT=3333
