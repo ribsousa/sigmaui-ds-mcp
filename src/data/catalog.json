@@ -4169,5 +4169,118 @@
       "Recomenda-se envolver a Table em um componente Card para uma melhor apresentação visual e delimitação."
     ],
     "example": "<script setup lang=\"ts\">\nimport {\n  Table,\n  TableHead,\n  TableBody,\n  TableRow,\n  TableHeader,\n  TableCell,\n  TableCaption,\n} from '@bernoulli/sigmaui';\n</script>\n<template>\n  <Table>\n    <TableCaption>Uma lista simples de itens.</TableCaption>\n    <TableHeader>\n      <TableRow>\n        <TableHead>Item</TableHead>\n        <TableHead class=\"text-right\">Quantidade</TableHead>\n      </TableRow>\n    </TableHeader>\n    <TableBody>\n      <TableRow>\n        <TableCell class=\"font-medium\">Maçãs</TableCell>\n        <TableCell class=\"text-right\">10</TableCell>\n      </TableRow>\n      <TableRow>\n        <TableCell class=\"font-medium\">Laranjas</TableCell>\n        <TableCell class=\"text-right\">5</TableCell>\n      </TableRow>\n    </TableBody>\n  </Table>\n</template>"
+  },
+  {
+    "name": "InputTimePicker",
+    "category": "inputs",
+    "description": "Permite ao usuário selecionar um horário específico (hora e minuto) através de um seletor interativo em um popover.",
+    "whenToUse": "Ideal para campos de formulário onde a entrada de horário é necessária.",
+    "whenNotToUse": "Não use para seleção de datas ou quando apenas a hora ou minuto isoladamente é relevante.",
+    "props": [
+      {
+        "name": "modelValue",
+        "type": "string | null",
+        "required": false,
+        "default": "null",
+        "description": "Valor do horário selecionado no formato HH:mm."
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "required": false,
+        "default": "null",
+        "description": "Rótulo exibido acima do campo de seleção de horário."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "required": false,
+        "default": "'Selecionar'",
+        "description": "Texto exibido quando nenhum horário é selecionado."
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "default": "null",
+        "description": "Nome do campo, usado para submissão de formulários e validação."
+      },
+      {
+        "name": "required",
+        "type": "boolean",
+        "required": false,
+        "default": "false",
+        "description": "Indica se o campo é obrigatório."
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "required": false,
+        "default": "false",
+        "description": "Desabilita a interação com o campo de seleção de horário."
+      },
+      {
+        "name": "readonly",
+        "type": "boolean",
+        "required": false,
+        "default": "false",
+        "description": "Torna o campo somente leitura, impedindo a alteração do valor."
+      },
+      {
+        "name": "min",
+        "type": "string",
+        "required": false,
+        "default": "null",
+        "description": "Horário mínimo permitido para seleção no formato HH:mm."
+      },
+      {
+        "name": "max",
+        "type": "string",
+        "required": false,
+        "default": "null",
+        "description": "Horário máximo permitido para seleção no formato HH:mm."
+      },
+      {
+        "name": "minuteStep",
+        "type": "number",
+        "required": false,
+        "default": "5",
+        "description": "Intervalo de minutos para as opções de seleção (ex: 5, 10, 15)."
+      },
+      {
+        "name": "is24h",
+        "type": "boolean",
+        "required": false,
+        "default": "true",
+        "description": "Define se o formato de exibição e seleção é 24 horas."
+      },
+      {
+        "name": "variant",
+        "type": "string",
+        "required": false,
+        "default": "'default'",
+        "description": "Define a variante visual do botão de seleção de horário."
+      },
+      {
+        "name": "clearable",
+        "type": "boolean",
+        "required": false,
+        "default": "false",
+        "description": "Permite limpar o horário selecionado."
+      }
+    ],
+    "events": [
+      {
+        "name": "update:modelValue",
+        "payload": "string | null",
+        "description": "Emitido quando o horário selecionado é alterado."
+      }
+    ],
+    "notes": [
+      "A validação de formulário é integrada via vee-validate quando o prop 'name' é fornecido.",
+      "Os props 'min' e 'max' devem ser fornecidos no formato 'HH:mm' e respeitam o 'minuteStep'.",
+      "O componente utiliza um popover para a seleção, garantindo que o campo de entrada principal seja apenas para exibição."
+    ],
+    "example": "<script setup lang=\"ts\">\nimport { ref } from 'vue';\nimport { InputTimePicker } from '@bernoulli/sigmaui';\nconst selectedTime = ref<string | null>('10:30');\n</script>\n<template>\n  <div style=\"width: 250px\">\n    <InputTimePicker\n      v-model=\"selectedTime\"\n      label=\"Horário da Reunião\"\n      placeholder=\"Selecione um horário\"\n      :minute-step=\"15\"\n      :is24h=\"true\"\n      clearable\n    />\n    <p class=\"mt-4\">Horário selecionado: {{ selectedTime || 'Nenhum' }}</p>\n  </div>\n</template>"
   }
 ]
